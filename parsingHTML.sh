@@ -30,7 +30,7 @@ else
                         printf "\e[37m%-5s \e[31m%-34s \e[36m%s\e[0m\n" "$i" "$domain" "$ips"
                         ((i++))
                 done 
-        }
+        } | grep -v "found:"
         printf "\n\e[35m==============================================================================================>
         printf "\n\n"
         printf "\e[34m[+] Concluido: Analise em \e[31m$1 \e[34mcompleta\e[0m"
